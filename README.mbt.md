@@ -71,10 +71,8 @@ The [Mooncakes module API reference](https://mooncakes.io/docs/totto2727/agent-s
 
 ## Development
 
-For repository structure and development commands, see [AGENTS.md](./AGENTS.md).
+See [AGENTS.md](./AGENTS.md) for package boundaries, rules, and development commands.
 
 ## License
 
 MIT; see [LICENSE](./LICENSE).
-
-_This README was generated from the [share-artifact skill](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/SKILL.md) and [README template](https://raw.githubusercontent.com/totto2727-org/agent/refs/heads/main/plugins/totto2727-coding/skills/share-artifact/readme/template.md)._
